@@ -101,7 +101,7 @@ SUPABASE_KEY=your_anon_key_here
 ### 5.Run the Application
 
 ## Streamlit Frontend
-stramlit run frontend/app.py
+streamlit run frontend/app.py
 
 The app will open in your browser at `http://localhost:8501`
 
@@ -167,8 +167,9 @@ Coordinates task processing and interactions with the database layer.
 **Compliance and Reporting**: Implement tools to help meet regulatory requirements with detailed audit reports.
 
 ### Support
-Contact : 8639327507
-email: 23b81a7224@cvr.ac.in
+Contact:8639336ldn
+email:23b81a7224@cvr.ac.in
+
 
 
 
